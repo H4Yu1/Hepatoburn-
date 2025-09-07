@@ -1,0 +1,951 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hepatoburn® | Advanced Liver Support Formula for Weight Loss</title>
+    <meta name="description" content="Discover Hepatoburn: The scientifically-formulated liver support supplement that helps boost metabolism, burn fat, and improve energy levels naturally.">
+    <style>
+        :root {
+            --primary: #2A6B3F;
+            --secondary: #6DAF84;
+            --accent: #F8B400;
+            --light: #F5F9F7;
+            --dark: #1A2C21;
+            --gray: #6B7280;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+        }
+        
+        body {
+            color: var(--dark);
+            line-height: 1.6;
+            background-color: #fff;
+            overflow-x: hidden;
+        }
+        
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* Header Styles */
+        header {
+            background: linear-gradient(to right, var(--primary), var(--secondary));
+            color: white;
+            padding: 15px 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+        
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            font-size: 24px;
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+        }
+        
+        .logo span {
+            color: var(--accent);
+        }
+        
+        .nav-links {
+            display: flex;
+            gap: 25px;
+        }
+        
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            transition: all 0.3s ease;
+        }
+        
+        .nav-links a:hover {
+            color: var(--accent);
+        }
+        
+        .cta-button {
+            background-color: var(--accent);
+            color: var(--dark);
+            padding: 10px 25px;
+            border-radius: 50px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+        }
+        
+        .cta-button:hover {
+            background-color: #ffca38;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+        }
+        
+        /* Hero Section */
+        .hero {
+            padding: 80px 0;
+            background: linear-gradient(to bottom, rgba(245, 249, 247, 0.8), rgba(245, 249, 247, 0.4)), url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect fill="%236DAF84" fill-opacity="0.1" width="100" height="100"/></svg>');
+            position: relative;
+        }
+        
+        .hero-content {
+            display: flex;
+            align-items: center;
+            gap: 40px;
+        }
+        
+        .hero-text {
+            flex: 1;
+        }
+        
+        .hero-image {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+        }
+        
+        .hero-badge {
+            background-color: var(--accent);
+            color: var(--dark);
+            padding: 8px 15px;
+            border-radius: 50px;
+            font-size: 14px;
+            font-weight: 600;
+            display: inline-block;
+            margin-bottom: 15px;
+        }
+        
+        h1 {
+            font-size: 48px;
+            line-height: 1.2;
+            margin-bottom: 20px;
+            color: var(--primary);
+        }
+        
+        .hero p {
+            font-size: 18px;
+            margin-bottom: 30px;
+            color: var(--gray);
+        }
+        
+        .product-image {
+            max-width: 100%;
+            border-radius: 20px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+            transform: perspective(800px) rotateY(-10deg);
+            transition: all 0.5s ease;
+        }
+        
+        .product-image:hover {
+            transform: perspective(800px) rotateY(0);
+        }
+        
+        /* Benefits Section */
+        .benefits {
+            padding: 80px 0;
+            background-color: var(--light);
+        }
+        
+        .section-title {
+            text-align: center;
+            font-size: 36px;
+            margin-bottom: 50px;
+            color: var(--primary);
+        }
+        
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        
+        .benefit-card {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            transition: all 0.3s ease;
+            text-align: center;
+        }
+        
+        .benefit-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+        }
+        
+        .benefit-icon {
+            width: 70px;
+            height: 70px;
+            background-color: var(--secondary);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            font-size: 28px;
+        }
+        
+        .benefit-card h3 {
+            font-size: 22px;
+            margin-bottom: 15px;
+            color: var(--primary);
+        }
+        
+        /* How It Works */
+        .how-it-works {
+            padding: 80px 0;
+        }
+        
+        .process-steps {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 50px;
+            position: relative;
+        }
+        
+        .process-steps::before {
+            content: '';
+            position: absolute;
+            top: 40px;
+            left: 0;
+            right: 0;
+            height: 2px;
+            background-color: var(--secondary);
+            z-index: 1;
+        }
+        
+        .step {
+            text-align: center;
+            position: relative;
+            z-index: 2;
+            flex: 1;
+        }
+        
+        .step-number {
+            width: 80px;
+            height: 80px;
+            background-color: var(--primary);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 30px;
+            font-weight: 700;
+            margin: 0 auto 20px;
+        }
+        
+        /* Ingredients */
+        .ingredients {
+            padding: 80px 0;
+            background-color: var(--light);
+        }
+        
+        .ingredients-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+        
+        .ingredient-card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+        }
+        
+        .ingredient-image {
+            height: 200px;
+            background-color: var(--secondary);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 50px;
+        }
+        
+        .ingredient-content {
+            padding: 20px;
+        }
+        
+        /* Testimonials */
+        .testimonials {
+            padding: 80px 0;
+        }
+        
+        .testimonial-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        
+        .testimonial-card {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+        }
+        
+        .testimonial-text {
+            font-style: italic;
+            margin-bottom: 20px;
+            position: relative;
+            padding: 0 20px;
+        }
+        
+        .testimonial-text::before,
+        .testimonial-text::after {
+            content: '"';
+            font-size: 50px;
+            color: var(--secondary);
+            opacity: 0.3;
+            position: absolute;
+        }
+        
+        .testimonial-text::before {
+            top: -20px;
+            left: -10px;
+        }
+        
+        .testimonial-text::after {
+            bottom: -40px;
+            right: -10px;
+        }
+        
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+        }
+        
+        .author-avatar {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background-color: var(--secondary);
+            margin-right: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: bold;
+        }
+        
+        /* Pricing */
+        .pricing {
+            padding: 80px 0;
+            background: linear-gradient(to bottom, var(--primary), var(--secondary));
+            color: white;
+            text-align: center;
+        }
+        
+        .pricing .section-title {
+            color: white;
+        }
+        
+        .pricing-options {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-top: 50px;
+        }
+        
+        .pricing-card {
+            background: white;
+            color: var(--dark);
+            border-radius: 15px;
+            padding: 40px 30px;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+            flex: 1;
+            max-width: 350px;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .most-popular {
+            position: absolute;
+            top: 15px;
+            right: -35px;
+            background: var(--accent);
+            color: var(--dark);
+            padding: 5px 40px;
+            transform: rotate(45deg);
+            font-weight: 600;
+            font-size: 14px;
+        }
+        
+        .price {
+            font-size: 48px;
+            font-weight: 700;
+            margin: 20px 0;
+            color: var(--primary);
+        }
+        
+        .price span {
+            font-size: 16px;
+            font-weight: normal;
+        }
+        
+        .pricing-features {
+            list-style: none;
+            margin: 20px 0;
+            text-align: left;
+        }
+        
+        .pricing-features li {
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+        }
+        
+        .pricing-features li::before {
+            content: '✓';
+            color: var(--secondary);
+            font-weight: bold;
+            margin-right: 10px;
+        }
+        
+        /* FAQ */
+        .faq {
+            padding: 80px 0;
+        }
+        
+        .accordion {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .accordion-item {
+            border-bottom: 1px solid #e2e8f0;
+            margin-bottom: 15px;
+        }
+        
+        .accordion-header {
+            padding: 20px 0;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-weight: 600;
+        }
+        
+        .accordion-content {
+            padding: 0 0 20px;
+            display: none;
+        }
+        
+        .accordion-content.active {
+            display: block;
+        }
+        
+        /* Guarantee */
+        .guarantee {
+            padding: 80px 0;
+            background-color: var(--light);
+            text-align: center;
+        }
+        
+        .guarantee-badge {
+            width: 150px;
+            height: 150px;
+            background-color: var(--secondary);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 30px;
+            font-size: 60px;
+        }
+        
+        /* Footer */
+        footer {
+            background-color: var(--dark);
+            color: white;
+            padding: 60px 0 30px;
+        }
+        
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+        
+        .footer-logo {
+            font-size: 24px;
+            font-weight: 700;
+            margin-bottom: 20px;
+            display: inline-block;
+        }
+        
+        .footer-links h4 {
+            margin-bottom: 20px;
+            font-size: 18px;
+        }
+        
+        .footer-links ul {
+            list-style: none;
+        }
+        
+        .footer-links li {
+            margin-bottom: 10px;
+        }
+        
+        .footer-links a {
+            color: #cbd5e0;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+        
+        .footer-links a:hover {
+            color: var(--accent);
+        }
+        
+        .copyright {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            color: #cbd5e0;
+            font-size: 14px;
+        }
+        
+        /* Mobile Responsiveness */
+        @media (max-width: 768px) {
+            .hero-content {
+                flex-direction: column;
+            }
+            
+            h1 {
+                font-size: 36px;
+            }
+            
+            .pricing-options {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .process-steps {
+                flex-direction: column;
+                gap: 40px;
+            }
+            
+            .process-steps::before {
+                display: none;
+            }
+            
+            .nav-links {
+                display: none;
+            }
+            
+            .mobile-menu-btn {
+                display: block;
+            }
+        }
+        
+        /* Animations */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        .animate {
+            animation: fadeIn 0.8s ease forwards;
+        }
+        
+        .delay-1 { animation-delay: 0.2s; }
+        .delay-2 { animation-delay: 0.4s; }
+        .delay-3 { animation-delay: 0.6s; }
+        
+        /* Mobile Menu */
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            color: white;
+            font-size: 24px;
+            cursor: pointer;
+        }
+        
+        @media (max-width: 768px) {
+            .mobile-menu-btn {
+                display: block;
+            }
+            
+            .nav-links {
+                position: fixed;
+                top: 70px;
+                left: 0;
+                right: 0;
+                background: var(--primary);
+                flex-direction: column;
+                padding: 20px;
+                gap: 15px;
+                transform: translateY(-100%);
+                transition: all 0.3s ease;
+                box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+            }
+            
+            .nav-links.active {
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container header-container">
+            <div class="logo">Hepa<span>toburn</span></div>
+            <nav class="nav-links">
+                <a href="#benefits">Benefits</a>
+                <a href="#how-it-works">How It Works</a>
+                <a href="#ingredients">Ingredients</a>
+                <a href="#testimonials">Results</a>
+                <a href="#pricing">Pricing</a>
+            </nav>
+            <button class="mobile-menu-btn">☰</button>
+            <a href="https://2fe427xkoz5aamx4jddd3-ydv4.hop.clickbank.net" class="cta-button">Order Now</a>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container hero-content">
+            <div class="hero-text">
+                <div class="hero-badge">Advanced Formula</div>
+                <h1>Support Your Liver, Ignite Your Metabolism & Burn Stubborn Fat</h1>
+                <p>Hepatoburn is the first supplement specifically formulated to optimize liver function, boost natural fat-burning processes, and support healthy weight management.</p>
+                <a href="https://2fe427xkoz5aamx4jddd3-ydv4.hop.clickbank.net" class="cta-button">Try Hepatoburn Now</a>
+            </div>
+            <div class="hero-image">
+                <div class="product-image" style="width: 300px; height: 350px; background-color: var(--secondary); display: flex; align-items: center; justify-content: center; color: white; font-size: 20px;">Hepatoburn Product Image</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="benefits" id="benefits">
+        <div class="container">
+            <h2 class="section-title">Experience The Hepatoburn Difference</h2>
+            <div class="benefits-grid">
+                <div class="benefit-card animate">
+                    <div class="benefit-icon">⚡</div>
+                    <h3>Boost Energy Levels</h3>
+                    <p>Support your body's natural energy production without crashes or jitters.</p>
+                </div>
+                <div class="benefit-card animate delay-1">
+                    <div class="benefit-icon">🔥</div>
+                    <h3>Enhance Fat Burning</h3>
+                    <p>Activate your metabolism to burn stubborn fat, especially around the abdomen.</p>
+                </div>
+                <div class="benefit-card animate delay-2">
+                    <div class="benefit-icon">❤️</div>
+                    <h3>Support Liver Health</h3>
+                    <p>Provide essential nutrients that help your liver perform at its best.</p>
+                </div>
+                <div class="benefit-card animate delay-3">
+                    <div class="benefit-icon">🛡️</div>
+                    <h3>Natural Detoxification</h3>
+                    <p>Assist your body's natural detox processes for overall wellness.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="how-it-works" id="how-it-works">
+        <div class="container">
+            <h2 class="section-title">How Hepatoburn Works</h2>
+            <div class="process-steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h3>Liver Support</h3>
+                    <p>Powerful ingredients help optimize liver function and efficiency.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h3>Metabolism Boost</h3>
+                    <p>Your enhanced liver function naturally increases metabolic rate.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h3>Fat Burning</h3>
+                    <p>Your body becomes more efficient at burning stored fat for energy.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <h3>Sustainable Results</h3>
+                    <p>Experience lasting energy, weight management, and overall wellness.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="ingredients" id="ingredients">
+        <div class="container">
+            <h2 class="section-title">Powerful Science-Backed Ingredients</h2>
+            <div class="ingredients-grid">
+                <div class="ingredient-card">
+                    <div class="ingredient-image">M</div>
+                    <div class="ingredient-content">
+                        <h3>Milk Thistle Extract</h3>
+                        <p>Contains silymarin, a powerful antioxidant that supports liver health and protects liver cells from damage.</p>
+                    </div>
+                </div>
+                <div class="ingredient-card">
+                    <div class="ingredient-image">T</div>
+                    <div class="ingredient-content">
+                        <h3>Turmeric Extract</h3>
+                        <p>Curcumin in turmeric has anti-inflammatory properties that support liver function and overall wellness.</p>
+                    </div>
+                </div>
+                <div class="ingredient-card">
+                    <div class="ingredient-image">A</div>
+                    <div class="ingredient-content">
+                        <h3>Artichoke Extract</h3>
+                        <p>Stimulates bile production, aiding digestion and supporting the liver's natural detoxification processes.</p>
+                    </div>
+                </div>
+                <div class="ingredient-card">
+                    <div class="ingredient-image">C</div>
+                    <div class="ingredient-content">
+                        <h3>Choline</h3>
+                        <p>An essential nutrient that helps transport fat from the liver and supports metabolic functions.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <h2 class="section-title">Real People, Real Results</h2>
+            <div class="testimonial-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-text">
+                        I've struggled with weight loss for years. After taking Hepatoburn for 3 months, I've lost 22 pounds and have more energy than I've had in years!
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">S</div>
+                        <div>
+                            <strong>Sarah J.</strong>
+                            <p>Lost 22 lbs</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-text">
+                        My doctor said my liver enzymes were elevated. After 2 months of Hepatoburn, my follow-up tests showed significant improvement. Plus I've lost 15 pounds!
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">M</div>
+                        <div>
+                            <strong>Michael T.</strong>
+                            <p>Improved liver health</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-text">
+                        I was skeptical at first, but Hepatoburn has truly changed how I feel. I'm less bloated, have more energy, and finally breaking through my weight loss plateau.
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">J</div>
+                        <div>
+                            <strong>Jennifer L.</strong>
+                            <p>More energy, less bloating</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="pricing" id="pricing">
+        <div class="container">
+            <h2 class="section-title">Choose Your Package</h2>
+            <div class="pricing-options">
+                <div class="pricing-card">
+                    <h3>1 Month Supply</h3>
+                    <div class="price">$69<span>/bottle</span></div>
+                    <ul class="pricing-features">
+                        <li>30-day supply</li>
+                        <li>Free shipping</li>
+                        <li>60-day money back guarantee</li>
+                    </ul>
+                    <a href="https://2fe427xkoz5aamx4jddd3-ydv4.hop.clickbank.net" class="cta-button">Order Now</a>
+                </div>
+                <div class="pricing-card">
+                    <div class="most-popular">Most Popular</div>
+                    <h3>3 Month Supply</h3>
+                    <div class="price">$49<span>/bottle</span></div>
+                    <ul class="pricing-features">
+                        <li>90-day supply (3 bottles)</li>
+                        <li>Free shipping</li>
+                        <li>60-day money back guarantee</li>
+                        <li>2 free digital guides</li>
+                    </ul>
+                    <a href="https://2fe427xkoz5aamx4jddd3-ydv4.hop.clickbank.net" class="cta-button">Order Now</a>
+                </div>
+                <div class="pricing-card">
+                    <h3>6 Month Supply</h3>
+                    <div class="price">$39<span>/bottle</span></div>
+                    <ul class="pricing-features">
+                        <li>180-day supply (6 bottles)</li>
+                        <li>Free shipping</li>
+                        <li>60-day money back guarantee</li>
+                        <li>2 free digital guides</li>
+                        <li>Free supplement organizer</li>
+                    </ul>
+                    <a href="https://2fe427xkoz5aamx4jddd3-ydv4.hop.clickbank.net" class="cta-button">Order Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="faq" id="faq">
+        <div class="container">
+            <h2 class="section-title">Frequently Asked Questions</h2>
+            <div class="accordion">
+                <div class="accordion-item">
+                    <div class="accordion-header">How soon will I see results? <span>+</span></div>
+                    <div class="accordion-content">
+                        <p>Most customers report noticing increased energy levels within the first week. Significant weight loss results are typically seen after 4-8 weeks of consistent use alongside a healthy diet and exercise.</p>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <div class="accordion-header">Is Hepatoburn safe? <span>+</span></div>
+                    <div class="accordion-content">
+                        <p>Yes, Hepatoburn is made with natural ingredients and manufactured in a GMP-certified facility. However, if you have a medical condition or are taking medication, we recommend consulting with your healthcare provider before use.</p>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <div class="accordion-header">How should I take Hepatoburn? <span>+</span></div>
+                    <div class="accordion-content">
+                        <p>Take two capsules daily with a glass of water, preferably with a meal. For best results, maintain a balanced diet and stay hydrated.</p>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <div class="accordion-header">What is your return policy? <span>+</span></div>
+                    <div class="accordion-content">
+                        <p>We offer a 60-day money-back guarantee. If you're not satisfied with your results, simply return the bottles (even if empty) for a full refund, no questions asked.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="guarantee">
+        <div class="container">
+            <div class="guarantee-badge">✓</div>
+            <h2>60-Day Money Back Guarantee</h2>
+            <p>We're confident you'll love Hepatoburn and experience real results. Try it risk-free for 60 days. If you're not completely satisfied, we'll refund your purchase—no questions asked.</p>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <div class="footer-logo">Hepatoburn</div>
+                    <p>Advanced liver support formula for optimal metabolism and healthy weight management.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#benefits">Benefits</a></li>
+                        <li><a href="#how-it-works">How It Works</a></li>
+                        <li><a href="#ingredients">Ingredients</a></li>
+                        <li><a href="#testimonials">Testimonials</a></li>
+                        <li><a href="#pricing">Pricing</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Shipping & Returns</a></li>
+                        <li><a href="#">FAQs</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 Hepatoburn. All rights reserved.</p>
+                <p>These statements have not been evaluated by the Food and Drug Administration. This product is not intended to diagnose, treat, cure, or prevent any disease.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile Menu Toggle
+        document.querySelector('.mobile-menu-btn').addEventListener('click', function() {
+            document.querySelector('.nav-links').classList.toggle('active');
+        });
+        
+        // Accordion functionality
+        document.querySelectorAll('.accordion-header').forEach(header => {
+            header.addEventListener('click', () => {
+                const content = header.nextElementSibling;
+                content.classList.toggle('active');
+                header.querySelector('span').textContent = content.classList.contains('active') ? '−' : '+';
+            });
+        });
+        
+        // Animation on scroll
+        const observerOptions = {
+            root: null,
+            rootMargin: '0px',
+            threshold: 0.1
+        };
+        
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animate');
+                }
+            });
+        }, observerOptions);
+        
+        document.querySelectorAll('.benefit-card, .testimonial-card, .pricing-card').forEach(el => {
+            observer.observe(el);
+        });
+        
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                    
+                    // Close mobile menu if open
+                    document.querySelector('.nav-links').classList.remove('active');
+                }
+            });
+        });
+    </script>
+</body>
+</html> 
